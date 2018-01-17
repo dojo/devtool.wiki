@@ -1,1 +1,3 @@
-Welcome to the devtool wiki!
+## Resources 
+
+- https://developer.chrome.com/extensions/devtools

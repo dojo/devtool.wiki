@@ -34,5 +34,5 @@ Then DevTools can subscribe to that and act accordingly
 
 ### A sidebar in the Elements Panel
 
-We can show a custom sidebar in the Elements Panel so that when you inspect an element (in the built-in Elements Panel), a sidebar can show you extra properties on that element. This may be redundant with a Widget Inspector however.
+We can show a custom sidebar (`chrome.devtools.panels.elements.createSidebarPane`) in the Elements Panel so that when you inspect an element (in the built-in Elements Panel), a sidebar can show you extra properties on that element. This may be redundant with a Widget Inspector however.
 

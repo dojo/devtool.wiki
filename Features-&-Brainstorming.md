@@ -36,3 +36,17 @@ Then DevTools can subscribe to that and act accordingly
 
 We can show a custom sidebar (`chrome.devtools.panels.elements.createSidebarPane`) in the Elements Panel so that when you inspect an element (in the built-in Elements Panel), a sidebar can show you extra properties on that element. This may be redundant with a Widget Inspector however.
 
+
+### How to profile Dojo 2 core modules?
+
+Right now, in the diagnostics package, notice (using the `Router` as an example) - it's not like we copied and pasted all of router, and then annotated it with profiling functions, but rather, it 'wraps' the original `Router` (straight from node_modules) and hooks into the lifecycle functions, and then emits the necessary profiling stuff. We _don't_ want to do that anymore, but rather, we want to rely on on a technique like this:
+
+```js
+function render() {
+  emit('start render')
+  doTheRender()
+  emit('end render')
+}
+```
+
+We need to use webpack to remove 'dead code', e.g. profiling code for dev builds.

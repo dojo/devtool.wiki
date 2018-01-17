@@ -1,4 +1,6 @@
 - Gather requirements of what we think we want the final tool to look like
+- Understand Chrome extensions and their constraints
+- Evaluate other JS framework DevTools extensions
 - Do we start over or build from existing?
 - BUILD FLAGS FOR ENABLING DIAGONSTICS
 - What features should we have?
@@ -8,3 +10,4 @@
     - Logging?
     - Pattern inspections? i.e., give users a grade based on certain criteria.
         - Render performance - C
+    - Inspectable Dojo 2 apps without having change source code

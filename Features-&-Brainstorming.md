@@ -11,3 +11,10 @@
     - Pattern inspections? i.e., give users a grade based on certain criteria.
         - Render performance - C
     - Inspectable Dojo 2 apps without having change source code
+
+Clean code patterns to address:
+
+> setting up connections to the background page, all the things go through postMessage essentially right.
+which means postMessage will just grow and grow full of some kind of switch or if/else to handle all the messages
+how do we avoid that?
+and similar on receiving the response on the content script side

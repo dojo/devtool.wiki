@@ -1,0 +1,10 @@
+- Gather requirements of what we think we want the final tool to look like
+- Do we start over or build from existing?
+- BUILD FLAGS FOR ENABLING DIAGONSTICS
+- What features should we have?
+    - Highlight widget on render
+    - Widget inspector (like element inspector)
+    - Profiling
+    - Logging?
+    - Pattern inspections? i.e., give users a grade based on certain criteria.
+        - Render performance - C

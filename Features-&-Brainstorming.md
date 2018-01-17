@@ -20,3 +20,14 @@ Clean code patterns to address:
 which means postMessage will just grow and grow full of some kind of switch or if/else to handle all the messages
 how do we avoid that?
 and similar on receiving the response on the content script side
+
+Maybe `widget-core`, `dojo/routing` etc. can do this:
+
+```js
+window.postMessage({
+  greeting: 'hello there!',
+  source: 'my-devtools-extension'
+}, '*');
+```
+
+Then DevTools can subscribe to that and act accordingly

@@ -4,6 +4,8 @@
 - Do we start over or build from existing?
 - BUILD FLAGS FOR ENABLING DIAGONSTICS
 - What features should we have?
+    - https://github.com/dojo/devtool/issues/1
+        - How can we achieve these?
     - Highlight widget on render
     - Widget inspector (like element inspector)
     - Profiling

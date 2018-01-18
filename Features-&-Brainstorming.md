@@ -64,4 +64,16 @@ Those small icons next to the address bar, those are the page actions icons. At 
 
 https://github.com/facebook/react-devtools/tree/master/shells/webextension/src
 
+### Other thoughts
 
+- branding
+    + Would be useful, logo, UX
+- New debug package `import log from '@dojo/debug'`
+    + It can adopt a google analytics style technique where it pushes stuff into an array which can be collected by the extension when ready
+    + Dojo 2 Modules like widget-core, i18n etc can `import log from '@dojo/debug'` and log various event messages, however, this is better suited for the Console Panel (and use console grouping to make it look nicer)
+    + Where should emitted events go?
+        * Debug logs = console panel
+        * Performance timing info = Performance Panel with performance.mark
+        * Contextual info (like VDOM structure) - can go into a __window.dojo_devtool_debug__ array which is collected by the extension and presented within the custom panel
+- Emitting data from core Dojo packages
+    + Can use https://github.com/dojo/core/blob/master/docs/has.md to remove uneeded function calls

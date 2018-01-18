@@ -50,3 +50,16 @@ function render() {
 ```
 
 We need to use webpack to remove 'dead code', e.g. profiling code for dev builds.
+
+### Browser Actions
+
+Those small icons next to the address bar, those are the page actions icons. At least Vue and React DevTools currently highlight their icons when you land on a Vue/React page, this indicates to the user that the page is inspectable. It would be useful for Dojo DevTools to do something similar. When you click on this icon, we can also show a useful message to the user. React DevTools shows:
+
+> This page is using the development build of React. 🚧
+> Note that the development build is not suitable for production. 
+> Make sure to use the production build before deployment.
+> Open the developer tools, and the React tab will appear to the right.
+
+
+
+

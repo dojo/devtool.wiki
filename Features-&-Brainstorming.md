@@ -60,6 +60,8 @@ Those small icons next to the address bar, those are the page actions icons. At 
 > Make sure to use the production build before deployment.
 > Open the developer tools, and the React tab will appear to the right.
 
+### Message passing
 
+https://github.com/facebook/react-devtools/tree/master/shells/webextension/src
 
 

@@ -1,3 +1,10 @@
+What should the extension do?
+
+- Widget inspector (view the widget tree and edit properties)
+- Rendering monitor (see which widgets render, and when)
+- Stores Inspector (view and edit stores, time travel)
+
+
 - Gather requirements of what we think we want the final tool to look like
 - Understand Chrome extensions and their constraints
 - Evaluate other JS framework DevTools extensions
@@ -9,7 +16,6 @@
     - Highlight widget on render
     - Widget inspector (like element inspector)
     - Profiling
-    - Logging?
     - Pattern inspections? i.e., give users a grade based on certain criteria.
         - Render performance - C
     - Inspectable Dojo 2 apps without having change source code

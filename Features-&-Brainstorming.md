@@ -1,9 +1,15 @@
-What should the extension do?
+### What should the extension do?
 
 - Widget inspector (view the widget tree and edit properties)
 - Rendering monitor (see which widgets render, and when)
 - Stores Inspector (view and edit stores, time travel)
 
+### What should the extension _not_ do?
+
+- Diagnostic logging/event log
+- Stuff which DevTools can do itself
+
+### Other thoughts
 
 - Gather requirements of what we think we want the final tool to look like
 - Understand Chrome extensions and their constraints

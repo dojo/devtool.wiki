@@ -77,4 +77,4 @@ https://github.com/facebook/react-devtools/tree/master/shells/webextension/src
         * Contextual info (like VDOM structure) - can go into a __window.dojo_devtool_debug__ array which is collected by the extension and presented within the custom panel
 - Emitting data from core Dojo packages
     + Can use https://github.com/dojo/core/blob/master/docs/has.md to remove uneeded function calls
-- Other debugging clients. We could support, for example, automation tooling to extract the same diagnostic and profiling messaging which the DevTools extension would normally pick up.
+- Other debugging clients. We could support, for example, automation tooling to extract the same diagnostic and profiling messaging which the DevTools extension would normally pick up. Functional tests could hook into these and display output on test failures

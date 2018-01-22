@@ -4,33 +4,7 @@ Moving the contents of this Wiki page over to: https://github.com/dojo/devtool/i
 
 ---
 
-### What should the extension do?
-
-- Widget inspector (view the widget tree and edit properties)
-- Rendering monitor (see which widgets render, and when)
-- Stores Inspector (view and edit stores, time travel)
-
-### What should the extension _not_ do?
-
-- Diagnostic logging/event log
-- Stuff which DevTools can do itself
-
 ### Other thoughts
-
-- Gather requirements of what we think we want the final tool to look like
-- Understand Chrome extensions and their constraints
-- Evaluate other JS framework DevTools extensions
-- Do we start over or build from existing?
-- BUILD FLAGS FOR ENABLING DIAGONSTICS
-- What features should we have?
-    - https://github.com/dojo/devtool/issues/1
-        - How can we achieve these?
-    - Highlight widget on render
-    - Widget inspector (like element inspector)
-    - Profiling
-    - Pattern inspections? i.e., give users a grade based on certain criteria.
-        - Render performance - C
-    - Inspectable Dojo 2 apps without having change source code
 
 Clean code patterns to address:
 

@@ -1,3 +1,5 @@
+Moving the contents of this Wiki page over to: https://github.com/dojo/devtool/issues/4
+
 ### What should the extension do?
 
 - Widget inspector (view the widget tree and edit properties)
